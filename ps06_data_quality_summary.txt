@@ -1,0 +1,59 @@
+=== PS06 ROUND 1 DATA-QUALITY SUMMARY ===
+Merged dataset rows: 61,368 | columns: 60
+Merged UTC range: 2020-01-01 00:00:00+00:00 to 2026-12-31 23:00:00+00:00
+Duplicate UTC timestamps in merged data: 0
+Time gaps (> 1 hour) in timeline: 0
+Largest 3 gaps (hours):
+None
+
+--- Dst Status Counts ---
+status
+Normal     49143
+Missing    10566
+Storm       1659
+
+--- Dst Severity Bands ---
+severity_band
+Normal (> -50)            49143
+Missing Dst               10566
+Moderate (-100 to -50)     1391
+Strong (-200 to -100)       222
+Severe (<= -200)             46
+
+--- Dst Quality Flags ---
+quality
+provisional    40872
+NaN            10566
+final           8784
+realtime        1146
+
+--- Top Columns with Missing Values (%) ---
+proton_flux_gt2mev     100.00
+proton_flux_gt4mev     100.00
+proton_flux_gt1mev     100.00
+proton_flux_gt10mev     97.55
+proton_flux_gt60mev     97.55
+proton_flux_gt30mev     97.55
+pc_n_index              28.70
+dst_change_1h           17.22
+dst_nt                  17.22
+daily_mean_nt           17.22
+
+--- Zenodo Classified Storms (SuperMAG) ---
+Raw rows: 2,026 | Exact duplicates removed: 0
+Columns: ['Unnamed: 0', 'event_index', 'min_SMR', 'start_time', 'end_time', 'period', 'duration']
+Missing values:
+Unnamed: 0     0
+event_index    0
+min_SMR        0
+start_time     0
+end_time       0
+period         0
+duration       0
+Rows from 2020 onwards: 278
+Note: Per Zenodo V3 record description, the latest storms require manual verification.
+
+--- Sources ---
+1. WDC Kyoto Dst index via Hugging Face: juliensimon/dst-index (CC-BY-NC-4.0)
+2. NASA OMNI hourly solar wind via Hugging Face: juliensimon/omni-solar-wind-parameters
+3. SuperMAG classified storms via Zenodo (CERN): doi:10.5281/zenodo.15127938

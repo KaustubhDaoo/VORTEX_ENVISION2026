@@ -1,0 +1,21 @@
+[
+  "dst_nt",
+  "dst_lag_1h",
+  "dst_lag_2h",
+  "dst_lag_3h",
+  "dst_lag_6h",
+  "dst_lag_12h",
+  "dst_lag_24h",
+  "dst_change_1h",
+  "dst_change_3h",
+  "dst_change_6h",
+  "dst_min_6h",
+  "dst_mean_6h",
+  "dst_std_6h",
+  "dst_min_24h",
+  "dst_mean_24h",
+  "hour_sin",
+  "hour_cos",
+  "doy_sin",
+  "doy_cos"
+]

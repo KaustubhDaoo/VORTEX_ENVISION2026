@@ -1,0 +1,75 @@
+{
+  "quiet_medians": {
+    "dst_nt": -6.0,
+    "dst_lag_1h": -6.0,
+    "dst_lag_2h": -6.0,
+    "dst_lag_3h": -6.0,
+    "dst_lag_6h": -6.0,
+    "dst_lag_12h": -6.0,
+    "dst_lag_24h": -6.0,
+    "dst_change_1h": 0.0,
+    "dst_change_3h": 1.0,
+    "dst_change_6h": 1.0,
+    "dst_min_6h": -10.0,
+    "dst_mean_6h": -6.0,
+    "dst_std_6h": 2.7869,
+    "dst_min_24h": -16.0,
+    "dst_mean_24h": -6.2292,
+    "hour_sin": 0.0,
+    "hour_cos": 0.0,
+    "doy_sin": 0.0108,
+    "doy_cos": -0.0118
+  },
+  "comparison_table": [
+    {
+      "Model": "Persistence",
+      "Macro F1": 0.7603,
+      "High/Severe F1": 0.6484,
+      "Storm PR-AUC": "-",
+      "Macro PR-AUC": "-",
+      "Onset Caught": "0/230",
+      "High Esc": "0/55",
+      "False Alarms": 32
+    },
+    {
+      "Model": "RF (balanced)",
+      "Macro F1": 0.7192,
+      "High/Severe F1": 0.5509,
+      "Storm PR-AUC": 0.7983,
+      "Macro PR-AUC": 0.7743,
+      "Onset Caught": "41/230",
+      "High Esc": "2/55",
+      "False Alarms": 110
+    },
+    {
+      "Model": "RF (unweighted)",
+      "Macro F1": 0.7657,
+      "High/Severe F1": 0.6772,
+      "Storm PR-AUC": 0.8344,
+      "Macro PR-AUC": 0.8062,
+      "Onset Caught": "14/230",
+      "High Esc": "7/55",
+      "False Alarms": 43
+    },
+    {
+      "Model": "XGB (balanced)",
+      "Macro F1": 0.7113,
+      "High/Severe F1": 0.5647,
+      "Storm PR-AUC": 0.7642,
+      "Macro PR-AUC": 0.7479,
+      "Onset Caught": "48/230",
+      "High Esc": "3/55",
+      "False Alarms": 188
+    },
+    {
+      "Model": "XGB (unweighted)",
+      "Macro F1": 0.7315,
+      "High/Severe F1": 0.5917,
+      "Storm PR-AUC": 0.8168,
+      "Macro PR-AUC": 0.796,
+      "Onset Caught": "6/230",
+      "High Esc": "0/55",
+      "False Alarms": 26
+    }
+  ]
+}
