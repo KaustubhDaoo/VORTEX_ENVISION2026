@@ -8,7 +8,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 st.set_page_config(
-    page_title="PS06 — Geomagnetic Storm Risk Estimator",
+    page_title="Geomagnetic Storm Risk Estimator",
     layout="wide",
 )
 
@@ -105,7 +105,7 @@ test_df = load_test_data()
 hist_df, hist_source_label = load_history_data()
 storms_df = load_optional_csv("storms_classified_clean_2020_2025.csv", "start_time")
 
-st.title("PS06 — Geomagnetic Storm Intelligence & 6-Hour Risk Estimator")
+st.title("Geomagnetic Storm Intelligence & 6-Hour Risk Estimator")
 st.caption(
     "ENVISION 2K26 (Round 3 Prototype) • Non-Kaggle Open Science: WDC Kyoto Dst & SuperMAG (Zenodo) • "
     "Estimates geomagnetic disturbance risk only — not guaranteed infrastructure failure."
