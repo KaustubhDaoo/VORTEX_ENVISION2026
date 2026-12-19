@@ -107,7 +107,7 @@ storms_df = load_optional_csv("storms_classified_clean_2020_2025.csv", "start_ti
 
 st.title("Geomagnetic Storm Intelligence & 6-Hour Risk Estimator")
 st.caption(
-    "ENVISION 2K26 (Round 3 Prototype) • Non-Kaggle Open Science: WDC Kyoto Dst & SuperMAG (Zenodo) • "
+    "6-Hour Geomagnetic Disturbance Forecasting • Open Science Data: WDC Kyoto Dst & SuperMAG (Zenodo) • "
     "Estimates geomagnetic disturbance risk only — not guaranteed infrastructure failure."
 )
 
