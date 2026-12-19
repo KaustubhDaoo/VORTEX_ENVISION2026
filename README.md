@@ -21,3 +21,13 @@ Real-world, non-Kaggle, non-synthetic open-science datasets collected for Round 
 - Real missing-time gap in 2025–2026 Dst readings is preserved (no synthetic imputation).
 - Dst records combine `final`, `provisional`, and `realtime` quality flags.
 
+## Non-Kaggle Verification & Provenance Proof (`juliensimon/dst-index`)
+- **Zero Kaggle Involvement:** Hosted on **Hugging Face** and ingested directly from **World Data Center for Geomagnetism, Kyoto University** (`https://wdc.kugi.kyoto-u.ac.jp/dstdir/`).
+- **Automated Daily Pipeline:** Updated daily at `13:00 UTC` via GitHub Actions (`https://github.com/juliensimon/space-datasets`) with 200+ verified commits—not a manual or Kaggle-sourced file.
+- **License:** `CC-BY-NC-4.0`
+- **Direct Verification Links:**
+  - Dataset Card & Upstream Citation: https://huggingface.co/datasets/juliensimon/dst-index
+  - Raw `README.md` (source & stats): https://huggingface.co/datasets/juliensimon/dst-index/blob/0b884965f38c3fee558b0b4f2998913cb445fe55/README.md
+  - Automated Ingestion Code: https://github.com/juliensimon/space-datasets
+- **Verified Data Quality Mix:** `547,368` final, `40,872` provisional, `1,053` realtime hourly readings (`1957-01-01` to `2026-11-13`).
+
